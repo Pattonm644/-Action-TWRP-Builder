@@ -6,7 +6,7 @@
 
 ## Notice
 
-1. Github Actions service is **NOT** unlimited so to avoid waste, don't use unverified source code in this, the best used to automate builds of repositories that are already stabilized
+https://notebook.google.com/notebook/2e840c2b-acab-4187-ab6c-69c83b69ffa4https://notebook.google.com/notebook/2e840c2b-acab-4187-ab6c-69c83b69ffa41. Github Actions service is **NOT** unlimited so to avoid waste, don't use unverified source code in this, the best used to automate builds of repositories that are already stabilized
 
 2. Before you make any changes, make sure that the repository you are operating in belongs to you. **"Fork" if you want to commit code, otherwise use "Use this template"**
 
